@@ -2,75 +2,48 @@
 const projectsData = [
     {
         id: 1,
-        title: "Machine Learning Research",
-        description: "Advanced ML models for predictive analytics and data classification",
-        tags: ["Python", "TensorFlow", "Data Science"],
-        objectives: "Develop and optimize machine learning models for real-world applications",
-        methodology: "Implemented various algorithms including Random Forests, XGBoost, and Neural Networks",
-        results: "Achieved 94% accuracy on test dataset with significantly improved training efficiency",
-        visualizations: "Confusion matrices, ROC curves, feature importance plots",
-        awards: ["Best Paper Award 2024", "Innovation Prize"],
-        github: "https://github.com"
+        title: "Opioid Alterations in VTA–NAc Circuits",
+        publication: "Research Project",
+        description: "Hybrid biophysical-reinforcement model of reward prediction error",
+        tags: ["Neuroscience", "Machine Learning", "Computational Biology"],
+        github: "https://github.com/AnvayYadav/burisefinalproject",
+        project: "https://drive.google.com/file/d/1AXUIsPgTcUx5KZnyFPoRoKXDoptSJ_Hp/view?usp=sharing"
     },
     {
         id: 2,
-        title: "Data Visualization Platform",
-        description: "Interactive dashboards for real-time data analysis and insights",
-        tags: ["React", "D3.js", "Node.js"],
-        objectives: "Create an intuitive platform for data exploration and visualization",
-        methodology: "Built full-stack application with React frontend and Express backend",
-        results: "Successfully deployed with 10K+ monthly active users",
-        visualizations: "Interactive charts, heatmaps, real-time graphs",
-        awards: ["User Choice Award"],
-        github: "https://github.com"
+        title: "Colorectal Cancer Diagnostics via Generative Deep Learning",
+        publication: "Research Project",
+        description: "Generative deep learning for multiple modalities in medical imaging",
+        tags: ["Computer Vision", "Deep Learning", "Healthcare"],
+        github: "https://github.com/AnvayYadav/generative-ai-synthetic-data",
+        project: "https://drive.google.com/file/d/1yYFOs1FFEHDqSBD7BLnNIRuFFMjsuQDp/view?usp=sharing"
     },
     {
         id: 3,
-        title: "Deep Learning Applications",
-        description: "Computer vision and NLP projects using state-of-the-art models",
-        tags: ["PyTorch", "Computer Vision", "NLP"],
-        objectives: "Apply deep learning to solve complex vision and language problems",
-        methodology: "Trained custom CNN and transformer models on large datasets",
-        results: "Outperformed baseline models by 25% on key metrics",
-        visualizations: "Attention maps, activation visualizations, t-SNE plots",
-        awards: ["Technical Excellence Award"],
-        github: "https://github.com"
+        title: "Federated Learning in Healthcare",
+        publication: "Research Project",
+        description: "Secure, unbiased machine learning framework for early diagnosis",
+        tags: ["Federated Learning", "Privacy", "Healthcare"],
+        github: "https://github.com/AnvayYadav/federated-learning",
+        project: "https://drive.google.com/file/d/1Q9dDlH0AxfIL4DDpXhegPqI7WB8ooZcH/view?usp=sharing"
     },
     {
         id: 4,
-        title: "Web Performance Optimization",
-        description: "Tools and strategies for optimizing web application performance",
-        tags: ["JavaScript", "Performance", "Optimization"],
-        objectives: "Create tools to analyze and improve web performance metrics",
-        methodology: "Developed benchmarking suite and optimization framework",
-        results: "50% average improvement in Core Web Vitals for tested sites",
-        visualizations: "Performance metrics dashboard, waterfall charts",
-        awards: ["Developer Impact Award"],
-        github: "https://github.com"
+        title: "Machine Learning for Plasma Permittivity Predictions",
+        publication: "Research Project",
+        description: "Frequency-dependent plasma permittivity in wireless communications",
+        tags: ["Machine Learning", "Physics", "Telecommunications"],
+        github: "https://github.com/AnvayYadav/plasma-permittivity",
+        project: "#experience"
     },
     {
         id: 5,
-        title: "Natural Language Processing",
-        description: "Advanced NLP models for text analysis and understanding",
-        tags: ["NLP", "BERT", "Transformers"],
-        objectives: "Build NLP solutions for text classification and generation",
-        methodology: "Fine-tuned transformer models on domain-specific datasets",
-        results: "F1 score of 0.92 on multi-class classification task",
-        visualizations: "Word embeddings, attention patterns, classification reports",
-        awards: ["Innovation in NLP"],
-        github: "https://github.com"
-    },
-    {
-        id: 6,
-        title: "Cloud Infrastructure",
-        description: "Scalable infrastructure solutions for modern applications",
-        tags: ["AWS", "Docker", "Kubernetes"],
-        objectives: "Design and implement cloud-native infrastructure",
-        methodology: "Containerized applications and orchestrated with Kubernetes",
-        results: "99.9% uptime with 40% cost reduction",
-        visualizations: "Architecture diagrams, monitoring dashboards",
-        awards: ["Efficiency Award"],
-        github: "https://github.com"
+        title: "Open Coding Society Contributor",
+        publication: "Open Source",
+        description: "Contributing to open-source projects and community development",
+        tags: ["Open Source", "Community", "Development"],
+        github: "https://github.com/Open-Coding-Society/pages",
+        project: "#experience"
     }
 ];
 
@@ -78,16 +51,17 @@ const projectsData = [
 function renderProjects() {
     const projectsGrid = document.querySelector('.projects-grid');
     projectsGrid.innerHTML = projectsData.map(project => `
-        <div class="project-card" onclick="openProjectModal(${project.id})">
+        <div class="project-card">
             <h3 class="project-title">${project.title}</h3>
             <p class="project-description">${project.description}</p>
             <div class="project-tags">
                 ${project.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
             </div>
             <div class="project-links">
-                <a href="${project.github}" class="project-link" target="_blank" onclick="event.stopPropagation()">View GitHub</a>
-                <a href="#" class="project-link" onclick="event.stopPropagation(); openProjectModal(${project.id}); return false;">Learn More</a>
+                <a href="${project.github}" class="project-link" target="_blank">View GitHub ↗</a>
+                <a href="${project.project}" class="project-link" target="_blank">Project ↗</a>
             </div>
+            <div class="project-publication">${project.publication}</div>
         </div>
     `).join('');
 }

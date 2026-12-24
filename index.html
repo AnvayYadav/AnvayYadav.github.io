@@ -4,18 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anvay Yadav - Portfolio</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="container">
-            <div class="nav-brand">Anvay Yadav</div>
+            <div class="nav-brand">
+                <span class="brand-name">Anvay Yadav</span>
+                <span class="brand-subtitle">EECS · UC Berkeley</span>
+            </div>
             <ul class="nav-links">
                 <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#academics" class="nav-link">Academics</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="/contact" class="nav-link">Contact</a></li>
+                <li class="nav-divider"></li>
+                <li>
+                    <a href="https://www.linkedin.com/in/anvay-yadav" class="nav-social-link" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/AnvayYadav?tab=repositories" class="nav-social-link" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </li>
             </ul>
         </div>
     </nav>
@@ -24,11 +43,39 @@
     <section id="home" class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1 class="hero-title">Innovating Through Research & Code</h1>
-                <p class="hero-subtitle">Exploring the intersection of computer science, data science, and cutting-edge research</p>
+                <!-- Profile Image -->
+                <div class="profile-image-container">
+                    <img src="headshot.png" alt="Anvay Yadav" class="profile-image">
+                </div>
+
+                <!-- Subtitle -->
+                <div class="hero-subtitle-label">ELECTRICAL ENGINEERING & COMPUTER SCIENCES — UC BERKELEY</div>
+
+                <!-- Name -->
+                <h1 class="hero-title">Anvay Yadav</h1>
+
+                <!-- Description -->
+                <p class="hero-description">
+                    I'm an EECS student at UC Berkeley interested in artificial intelligence, machine learning, computer hardware, and quantitative finance. I'm excited to explore the intersection of software and hardware while applying computational methods to challenging problems across technology and finance.
+                </p>
+
+                <!-- Action Buttons -->
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary">Projects</a>
+                    <a href="AnvayYadavResume.pdf" target="_blank" class="btn btn-secondary">View Resume (PDF) ↗</a>
+                </div>
+
+                <!-- Contact Links -->
+                <div class="contact-footer">
+                    <a href="https://www.linkedin.com/in/anvay-yadav" class="social-link" target="_blank" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/AnvayYadav?tab=repositories" class="social-link" target="_blank" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:anvayyadav@berkeley.edu" class="social-link" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
                 </div>
             </div>
         </div>
@@ -37,34 +84,318 @@
     <!-- Projects Section -->
     <section id="projects" class="projects">
         <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
+            <h2 class="section-title">Projects</h2>
             <div class="projects-grid">
                 <!-- Projects will be loaded here by JavaScript -->
+            </div>
+
+            <!-- Publications Section -->
+            <div class="publications-section">
+                <h3 class="publications-title">Publications</h3>
+                <div class="publication-card">
+                    <div class="publication-header">
+                        <h4 class="publication-name">Computationally Simulating Opioid-Induced Alterations in VTA–NAc Circuits: A Hybrid Biophysical-Reinforcement Model of Reward Prediction Error</h4>
+                        <p class="publication-source">Neuromodec</p>
+                    </div>
+                    <p class="publication-description">
+                        Opioid misuse dysregulates the mesolimbic reward circuit through abnormal neuromodulation, yet the molecular-to-behavioral cascade lacks an integrative computational model. We developed a hybrid biophysical and reinforcement learning model in which NEURON-simulated mu-opioid receptor activation drives dopamine release between the Nucleus Accumbens and the Ventral Tegmental Area, feeding into a PyTorch temporal difference (TD) learning framework that computes reward prediction error (RPE) to model addictive opioid-induced behaviors.
+                    </p>
+                    <a href="https://www.neuromodec.org/journal/5/2/-OtdsEGoBlFj0M2Sqzx1/index.html" class="publication-link" target="_blank">
+                        Show publication ↗
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <p class="experience-subtitle">Internship and research experience across machine learning, computational biology, and software engineering.</p>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <div class="experience-title-section">
+                                    <h3 class="experience-company">Open Coding Society</h3>
+                                    <p class="experience-position">Software Engineer (Part-time)</p>
+                                </div>
+                                <div class="experience-meta">
+                                    <div class="experience-location">
+                                        <i class="fas fa-map-marker-alt"></i> San Diego, CA · Hybrid
+                                    </div>
+                                    <div class="experience-date">
+                                        <i class="fas fa-calendar"></i> Aug. 2025 – Jun. 2026
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="experience-description">
+                                <li>Developed features for Fortune Finders, an interactive financial literacy game focused on investing, trading, and portfolio management concepts.</li>
+                                <li>Designed the microblogging UI for lessons and implemented frontend functionality for certificate rewarding systems.</li>
+                                <li>Collaborated with a team to design gameplay systems and improve user experience through iterative testing and feedback.</li>
+                                <li>Built and tested interactive tools and simulations using JavaScript and web technologies to make finance concepts more engaging for students.</li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">React</span>
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Web Development</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-icon">
+                                    <i class="fas fa-microchip"></i>
+                                </div>
+                                <div class="experience-title-section">
+                                    <h3 class="experience-company">SDSU College of Engineering</h3>
+                                    <p class="experience-position">Electrical Engineering Intern</p>
+                                </div>
+                                <div class="experience-meta">
+                                    <div class="experience-location">
+                                        <i class="fas fa-map-marker-alt"></i> San Diego, CA
+                                    </div>
+                                    <div class="experience-date">
+                                        <i class="fas fa-calendar"></i> Jul. 2025 – Feb. 2026
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="experience-description">
+                                <li>Developed a neural-network model using scikit-learn to predict frequency-dependent plasma permittivity from electron density, temperature, and collision frequency, providing a fast surrogate for computationally expensive simulations.</li>
+                                <li>Applied multivariable calculus and electromagnetics to analyze electric fields and characterize plasma behavior.</li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">scikit-learn</span>
+                                <span class="tag">Electromagnetics</span>
+                                <span class="tag">Scientific Computing</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-icon">
+                                    <i class="fas fa-brain"></i>
+                                </div>
+                                <div class="experience-title-section">
+                                    <h3 class="experience-company">Boston University Research in Science and Engineering (RISE)</h3>
+                                    <p class="experience-position">Computational Neurobiology Researcher</p>
+                                </div>
+                                <div class="experience-meta">
+                                    <div class="experience-location">
+                                        <i class="fas fa-map-marker-alt"></i> Boston, MA
+                                    </div>
+                                    <div class="experience-date">
+                                        <i class="fas fa-calendar"></i> Jul. 2025 – Aug. 2025
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="experience-description">
+                                <li>Conducted wet-lab electrophysiology and computational analysis of experimentally collected neural activity data.</li>
+                                <li>Simulated opioid-induced alterations in mesolimbic reward circuits using NEURON and reinforcement learning to model distortions in reward prediction error and investigate potential pharmacological interventions.</li>
+                                <li>Selected for highly competitive program with ~6% acceptance rate.</li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">NEURON</span>
+                                <span class="tag">Reinforcement Learning</span>
+                                <span class="tag">Neuroscience</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-icon">
+                                    <i class="fas fa-dna"></i>
+                                </div>
+                                <div class="experience-title-section">
+                                    <h3 class="experience-company">UCSD Mentorship Assistance Program</h3>
+                                    <p class="experience-position">Researcher</p>
+                                </div>
+                                <div class="experience-meta">
+                                    <div class="experience-location">
+                                        <i class="fas fa-map-marker-alt"></i> San Diego, CA
+                                    </div>
+                                    <div class="experience-date">
+                                        <i class="fas fa-calendar"></i> Nov. 2024 – May 2025
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="experience-description">
+                                <li>Conducted computational research under Dr. Debashis Sahoo, Associate Professor at UCSD.</li>
+                                <li>Analyzed gene expression data using the Hegemon framework to identify Boolean relationships between TYROBP and FCER1G in Alzheimer's disease.</li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Hegemon</span>
+                                <span class="tag">Bioinformatics</span>
+                                <span class="tag">Gene Expression</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="experience-card">
+                            <div class="experience-header">
+                                <div class="experience-icon">
+                                    <i class="fas fa-paint-brush"></i>
+                                </div>
+                                <div class="experience-title-section">
+                                    <h3 class="experience-company">Borde</h3>
+                                    <p class="experience-position">UI/UX Intern</p>
+                                </div>
+                                <div class="experience-meta">
+                                    <div class="experience-location">
+                                        <i class="fas fa-map-marker-alt"></i> Pleasanton, CA
+                                    </div>
+                                    <div class="experience-date">
+                                        <i class="fas fa-calendar"></i> Jul. 2024 – Aug. 2024
+                                    </div>
+                                </div>
+                            </div>
+                            <ul class="experience-description">
+                                <li>Tested and verified computer vision models deployed for crop grading across multiple farms, identifying frontend bugs and issues.</li>
+                                <li>Used Postman to test API functionality and performance, ensuring reliable integration between the frontend and model services.</li>
+                            </ul>
+                            <div class="experience-tags">
+                                <span class="tag">UI/UX</span>
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">API Testing</span>
+                                <span class="tag">Postman</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academics Section -->
+    <section id="academics" class="academics">
+        <div class="container">
+            <h2 class="section-title">Academics</h2>
+            
+            <div class="academics-content">
+                <!-- UC Berkeley -->
+                <div class="education-block">
+                    <h3 class="education-school">University of California, Berkeley</h3>
+                    <p class="education-degree">Bachelor of Science, Electrical Engineering & Computer Sciences</p>
+                    <p class="education-meta">Expected May 2029 · Berkeley, CA</p>
+                    
+                    <div class="education-info">
+                        <p class="info-title">GPA:</p>
+                        <p class="info-text"><span class="highlight">4.0</span></p>
+                    </div>
+
+                    <div class="education-info">
+                        <p class="info-title">Current Coursework:</p>
+                        <p class="info-text">CS70 (Discrete Math & Probability), CS61B (Data Structures), ELENG 66 (Signals, Dynamics, and Info)</p>
+                    </div>
+
+                    <div class="education-info">
+                        <p class="info-title">Completed:</p>
+                        <p class="info-text">CS61A (A, Programming and Interpreters), MATH 54 (A+, Linear Algebra and Differential Equations), ENGIN 125 (A, Engineering Ethics), ANTHRO 122A (P)</p>
+                    </div>
+                </div>
+
+                <!-- Del Norte High School -->
+                <div class="education-block">
+                    <h3 class="education-school">Del Norte High School</h3>
+                    <p class="education-meta">San Diego, CA</p>
+                    
+                    <div class="education-info">
+                        <p class="info-title">GPA:</p>
+                        <p class="info-text"><span class="highlight">4.41</span> · 16 Advanced Courses (All A's)</p>
+                    </div>
+                    <div class="education-info">
+                        <p class="info-text">Coding4Kidz Club Vice President, Business Pitch Club President, Chemistry Tutoring President</p>
+                    </div>
+                </div>
+
+                <!-- MiraCosta Community College -->
+                <div class="education-block">
+                    <h3 class="education-school">MiraCosta Community College</h3>
+                    <p class="education-degree">Dual Enrollment</p>
+                    <p class="education-meta">Oceanside, CA</p>
+                    
+                    <div class="education-info">
+                        <p class="info-title">Coursework (All A's):</p>
+                        <p class="info-text">Math 155 (Calculus & Analytic Geometry II), Math 270 (Linear Algebra), Math 260 (Calculus and Analytic Geometry III)</p>
+                    </div>
+                </div>
+
+                <!-- Test Scores -->
+                <div class="education-block">
+                    <h3 class="education-school">Standardized Test Scores</h3>
+                    
+                    <div class="education-info">
+                        <p class="info-title">SAT:</p>
+                        <p class="info-text"><span class="highlight">1540</span> <span class="percentile">(99th percentile)</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-content">
+                <p>Download my resume or view it online.</p>
+                <div class="resume-buttons">
+                    <a href="AnvayYadavResume.pdf" target="_blank" class="btn btn-primary">View Resume (PDF) ↗</a>
+                    <a href="AnvayYadavResume.pdf" download class="btn btn-secondary">Download PDF ↓</a>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <p>I'm a passionate researcher and developer focused on solving complex problems through innovative solutions. My work spans machine learning, data science, and software engineering.</p>
+        <div class="container about-container">
+            <div class="about-image">
+                <img src="headshot.png" alt="Anvay Yadav">
             </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <p>Feel free to reach out for collaborations or inquiries</p>
-                <div class="contact-links">
-                    <a href="mailto:your.email@example.com" class="contact-link">Email</a>
-                    <a href="https://github.com" class="contact-link" target="_blank">GitHub</a>
-                    <a href="https://linkedin.com" class="contact-link" target="_blank">LinkedIn</a>
+            <div class="about-content-wrapper">
+                <div class="about-label">ABOUT</div>
+                <h2 class="about-title">Computational research and AI</h2>
+                <div class="about-text">
+                    <p>Hi, I'm Anvay Yadav, an Electrical Engineering and Computer Sciences (EECS) student at UC Berkeley interested in artificial intelligence, machine learning, software engineering, and computational research. I'm particularly interested in applying computational methods to complex problems in science, healthcare, and engineering.</p>
+                    
+                    <p>My research experience spans federated learning, generative deep learning, computational neuroscience, and plasma physics. Through research at Boston University, SDSU, UC San Diego, and independent projects, I've explored applications of machine learning ranging from medical diagnostics and synthetic data generation to neural circuit simulations and physics-based modeling. These experiences have strengthened my interest in interdisciplinary research and the intersection of computer science and mathematics.</p>
+                    
+                    <p>Beyond research, I enjoy developing software and building projects that translates concepts into practical applications. My technical experience includes machine learning frameworks, scientific computing, backend development, and API testing.</p>
+                    
+                    <p>At Berkeley, I'm continuing to strengthen my foundations in computer science and electrical engineering while independently exploring new areas of AI and software development. I'm eager to collaborate with others and develop solutions to challenging real world problems.</p>
                 </div>
+                <a href="/contact" class="btn btn-primary">Get in touch</a>
             </div>
         </div>
     </section>
@@ -77,6 +408,37 @@
         </div>
     </div>
 
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-left">
+                <h3 class="footer-name">Anvay Yadav</h3>
+                <p class="footer-subtitle">EECS — UC Berkeley</p>
+            </div>
+            <div class="footer-middle">
+                <a href="#projects" class="footer-link">Projects</a>
+                <a href="#experience" class="footer-link">Experience</a>
+                <a href="#academics" class="footer-link">Academics</a>
+                <a href="AnvayYadavResume.pdf" target="_blank" class="footer-link">Resume (PDF)</a>
+            </div>
+            <div class="footer-right">
+                <a href="mailto:anvayyadav@berkeley.edu" class="footer-social-link" target="_blank" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="https://github.com/AnvayYadav" class="footer-social-link" target="_blank" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/anvay-yadav" class="footer-social-link" target="_blank" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Anvay Yadav · anvayyadav.com</p>
+        </div>
+    </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
+
